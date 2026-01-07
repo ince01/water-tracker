@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<strings>
+    <string id="AppName">Water Tracker</string>
+    <string id="Add250">Add 250ml</string>
+    <string id="Add500">Add 500ml</string>
+    <string id="CustomAmount">Custom Amount</string>
+    <string id="History">History</string>
+    <string id="ResetToday">Reset Today</string>
+    <string id="DrinkReminder">Time to drink water!</string>
+    <string id="NoHistory">No history yet</string>
+
+    <!-- Settings strings -->
+    <string id="DailyGoalTitle">Daily Goal (ml)</string>
+    <string id="ReminderIntervalTitle">Reminder Interval</string>
+    <string id="ReminderOff">Off</string>
+    <string id="Reminder1Hour">Every 1 hour</string>
+    <string id="Reminder2Hours">Every 2 hours</string>
+    <string id="Reminder3Hours">Every 3 hours</string>
+    <string id="QuickAdd1Title">Quick Add Button 1 (ml)</string>
+    <string id="QuickAdd2Title">Quick Add Button 2 (ml)</string>
+    <string id="DNDStartTitle">Do Not Disturb Start Hour</string>
+    <string id="DNDEndTitle">Do Not Disturb End Hour</string>
+</strings>

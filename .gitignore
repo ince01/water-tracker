@@ -1,0 +1,26 @@
+# Developer keys (sensitive)
+developer_key
+*.der
+*.pem
+
+# Build outputs
+*.prg
+*.prg.debug.xml
+bin/
+
+# Connect IQ SDK cache
+.connectiq/
+
+# IDE files
+.project
+.settings/
+*.sublime-*
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak

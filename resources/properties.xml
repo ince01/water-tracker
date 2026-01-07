@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<properties>
+    <property id="dailyGoal" type="number">2000</property>
+    <property id="reminderInterval" type="number">1</property>
+    <property id="quickAdd1" type="number">250</property>
+    <property id="quickAdd2" type="number">500</property>
+    <property id="dndStartHour" type="number">22</property>
+    <property id="dndEndHour" type="number">7</property>
+</properties>

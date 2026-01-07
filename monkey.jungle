@@ -1,0 +1,7 @@
+project.manifest = manifest.xml
+
+base.sourcePath = source
+base.resourcePath = resources
+
+fr165.resourcePath = $(fr165.resourcePath);resources
+fr165m.resourcePath = $(fr165m.resourcePath);resources

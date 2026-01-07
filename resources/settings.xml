@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<settings>
+    <setting propertyKey="@Properties.dailyGoal" title="@Strings.DailyGoalTitle">
+        <settingConfig type="numeric" min="500" max="5000" increment="100"/>
+    </setting>
+
+    <setting propertyKey="@Properties.reminderInterval" title="@Strings.ReminderIntervalTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.ReminderOff</listEntry>
+            <listEntry value="1">@Strings.Reminder1Hour</listEntry>
+            <listEntry value="2">@Strings.Reminder2Hours</listEntry>
+            <listEntry value="3">@Strings.Reminder3Hours</listEntry>
+        </settingConfig>
+    </setting>
+
+    <setting propertyKey="@Properties.quickAdd1" title="@Strings.QuickAdd1Title">
+        <settingConfig type="numeric" min="50" max="1000" increment="50"/>
+    </setting>
+
+    <setting propertyKey="@Properties.quickAdd2" title="@Strings.QuickAdd2Title">
+        <settingConfig type="numeric" min="50" max="1000" increment="50"/>
+    </setting>
+
+    <setting propertyKey="@Properties.dndStartHour" title="@Strings.DNDStartTitle">
+        <settingConfig type="numeric" min="0" max="23" increment="1"/>
+    </setting>
+
+    <setting propertyKey="@Properties.dndEndHour" title="@Strings.DNDEndTitle">
+        <settingConfig type="numeric" min="0" max="23" increment="1"/>
+    </setting>
+</settings>
